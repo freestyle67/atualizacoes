@@ -1,8 +1,8 @@
 {
-  "versao": "1.5.1",
-  "ficheiro": "GestaoPastelaria-Setup-1.5.1.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaopastelaria-v1.5.1/GestaoPastelaria-Setup-1.5.1.exe",
-  "sha256": "a933f2196d961195dc5ac08429aa1efa0d13fea5c9afebd420ab1d9c2d464bff",
-  "tamanho": 116055138,
-  "data": "2026-11-30T13:44:13Z"
+  "versao": "1.6.0",
+  "ficheiro": "GestaoPastelaria-Setup-1.6.0.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaopastelaria-v1.6.0/GestaoPastelaria-Setup-1.6.0.exe",
+  "sha256": "1cd256fc7a7cdab3547ffe1d4f24df3007d85d105ed4e9839ce94a65127b4880",
+  "tamanho": 116036705,
+  "data": "2026-12-01T10:33:59Z"
 }
