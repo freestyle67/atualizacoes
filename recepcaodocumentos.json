@@ -1,8 +1,8 @@
 {
-  "versao": "2.12",
-  "ficheiro": "Instalar_RecepcaoDocumentos_2.12.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/recepcaodocumentos-v2.12/Instalar_RecepcaoDocumentos_2.12.exe",
-  "sha256": "42cb3b83107774ef70bdb50b00f048aa9dbbd8b63d9ff7c9d6e531465e39c93c",
-  "tamanho": 65453676,
-  "data": "2026-12-06T10:06:59Z"
+  "versao": "2.13",
+  "ficheiro": "Instalar_RecepcaoDocumentos_2.13.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/recepcaodocumentos-v2.13/Instalar_RecepcaoDocumentos_2.13.exe",
+  "sha256": "35c2e91c51dde4c6c510e24d9e2a21c62d18c473cbd8272c2b93bbaa49bd37aa",
+  "tamanho": 65463795,
+  "data": "2026-12-06T11:02:55Z"
 }
