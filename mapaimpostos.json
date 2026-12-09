@@ -1,8 +1,8 @@
 {
-  "versao": "2.29",
-  "ficheiro": "Instalador_MapaImpostos_2.29.zip",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/mapaimpostos-v2.29/Instalador_MapaImpostos_2.29.zip",
-  "sha256": "3ccd8bdd99ec863784e0636ac85096dc38be2608a44b0e3f1d09113b8ab100c9",
-  "tamanho": 16520113,
-  "data": "2026-12-09T12:17:40Z"
+  "versao": "2.30",
+  "ficheiro": "Instalador_MapaImpostos_2.30.zip",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/mapaimpostos-v2.30/Instalador_MapaImpostos_2.30.zip",
+  "sha256": "a54ef8cc62d464295b833b32b138171137b5032e5d5fe83572786ea83bd017a2",
+  "tamanho": 16519984,
+  "data": "2026-12-09T12:38:23Z"
 }
