@@ -1,8 +1,8 @@
 {
-  "versao": "4.30",
-  "ficheiro": "Instalar_RegistoFaltas_4.30.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/registofaltas-v4.30/Instalar_RegistoFaltas_4.30.exe",
-  "sha256": "732d1c1d2cd7d1d353c31d07cc7bf1869cedd8da07be8076c2876e449db156ac",
-  "tamanho": 19836248,
-  "data": "2026-12-15T09:13:52Z"
+  "versao": "4.31",
+  "ficheiro": "Instalar_RegistoFaltas_4.31.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/registofaltas-v4.31/Instalar_RegistoFaltas_4.31.exe",
+  "sha256": "259fc94f9d7aa3e143ebc1e18ff316cb44951c11112c2bba9ec3815e6ecf8cc4",
+  "tamanho": 19834069,
+  "data": "2026-12-15T10:08:42Z"
 }
