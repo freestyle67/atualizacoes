@@ -1,8 +1,8 @@
 {
-  "versao": "1.1",
-  "ficheiro": "Instalar_GestaoBackups_1.1.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaobackups-v1.1/Instalar_GestaoBackups_1.1.exe",
-  "sha256": "571f2f8b70c0972aad4a3921ce5d78806ecffe4b7a8452f2e6a875366a2d94e6",
-  "tamanho": 42648325,
-  "data": "2026-12-22T18:35:33Z"
+  "versao": "1.2",
+  "ficheiro": "Instalar_GestaoBackups_1.2.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaobackups-v1.2/Instalar_GestaoBackups_1.2.exe",
+  "sha256": "5f01490768b2da9018362b1b98f8ad0d3a6e61124e8ea1e4d53cffc960f6175c",
+  "tamanho": 42644336,
+  "data": "2026-12-22T19:28:32Z"
 }
