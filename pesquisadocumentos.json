@@ -1,8 +1,8 @@
 {
-  "versao": "1.10",
-  "ficheiro": "Instalar_PesquisaDocumentos_1.10.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/pesquisadocumentos-v1.10/Instalar_PesquisaDocumentos_1.10.exe",
-  "sha256": "ad86fdabd618c7420ff5190746a2ac67be1205d1ec6f2707801c9098a82f7e2f",
-  "tamanho": 69252060,
-  "data": "2026-12-22T15:05:14Z"
+  "versao": "1.11",
+  "ficheiro": "Instalar_PesquisaDocumentos_1.11.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/pesquisadocumentos-v1.11/Instalar_PesquisaDocumentos_1.11.exe",
+  "sha256": "62bf340634ad3af36ec67d6c01289ed61ee6f63ddbf790cf887ff85ab4e83fae",
+  "tamanho": 69247904,
+  "data": "2026-12-23T16:10:05Z"
 }
