@@ -1,8 +1,8 @@
 {
-  "versao": "1.1",
-  "ficheiro": "Instalar_PedidosWRK_1.1.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/pedidoswrk-v1.1/Instalar_PedidosWRK_1.1.exe",
-  "sha256": "a03fe3bd014ed5835b46eafdd4d7335cc699b7eb784f22e550109607f048de00",
-  "tamanho": 64542051,
-  "data": "2026-12-28T17:37:58Z"
+  "versao": "1.2",
+  "ficheiro": "Instalar_PedidosWRK_1.2.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/pedidoswrk-v1.2/Instalar_PedidosWRK_1.2.exe",
+  "sha256": "c0a59aa3959caef789cc93f93c005dacf374954ee47c4c29050efef2dca338c3",
+  "tamanho": 64595228,
+  "data": "2026-12-28T17:46:35Z"
 }
