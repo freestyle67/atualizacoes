@@ -1,8 +1,8 @@
 {
-  "versao": "1.11.4",
-  "ficheiro": "GestaoEquipamentos-Setup-1.11.4.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaoequipamentos-v1.11.4/GestaoEquipamentos-Setup-1.11.4.exe",
-  "sha256": "8a2b67ecec8d494cfcb1ae15fb3a52f43efa375a41856c74a77498d0a2a1f795",
-  "tamanho": 135607747,
-  "data": "2026-12-30T11:28:20Z"
+  "versao": "1.12.0",
+  "ficheiro": "GestaoEquipamentos-Setup-1.12.0.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaoequipamentos-v1.12.0/GestaoEquipamentos-Setup-1.12.0.exe",
+  "sha256": "57ed2b48157ece7f243997912b40330ec3e7271e9662b19087a2a68fb002209e",
+  "tamanho": 135853262,
+  "data": "2026-12-30T13:39:06Z"
 }
