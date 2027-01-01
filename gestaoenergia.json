@@ -1,8 +1,8 @@
 {
-  "versao": "1.7.0",
-  "ficheiro": "GestaoEnergia-Setup-1.7.0.exe",
-  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaoenergia-v1.7.0/GestaoEnergia-Setup-1.7.0.exe",
-  "sha256": "035de87b7d28fc60f5dafb3bd61b5173dd1d96c2154ba49870ded71cc2ed0781",
-  "tamanho": 131580790,
-  "data": "2026-12-16T21:06:49Z"
+  "versao": "1.8.0",
+  "ficheiro": "GestaoEnergia-Setup-1.8.0.exe",
+  "url": "https://github.com/freestyle67/atualizacoes/releases/download/gestaoenergia-v1.8.0/GestaoEnergia-Setup-1.8.0.exe",
+  "sha256": "85fa1a0917b5a4b9737e05d0d69ae90deb8838c156daf6148a1601b0503e7a84",
+  "tamanho": 131601177,
+  "data": "2027-01-01T13:02:19Z"
 }
